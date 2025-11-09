@@ -1,0 +1,6 @@
+framework module Pods_FlowyTests {
+  umbrella header "Pods-FlowyTests-umbrella.h"
+
+  export *
+  module * { export * }
+}

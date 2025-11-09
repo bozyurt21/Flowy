@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		0F321730BB7F970AB560789A /* Pods_FlowyTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 05DCF33CA4BABB953C164B1A /* Pods_FlowyTests.framework */; };
+		3876A2ABF043EC634C32852D /* Pods_Flowy.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 228FC7309A3C301DD73BFC5A /* Pods_Flowy.framework */; };
+		3E40DBEAB4AB5382AFF563C3 /* Pods_Flowy_FlowyUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 89FB961464A4CD6FAE84504F /* Pods_Flowy_FlowyUITests.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		1D3EB6212EC0EB7500190420 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,24 +30,39 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		0371CC8D88D1097B2B013417 /* Pods-FlowyTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FlowyTests.debug.xcconfig"; path = "Target Support Files/Pods-FlowyTests/Pods-FlowyTests.debug.xcconfig"; sourceTree = "<group>"; };
+		05DCF33CA4BABB953C164B1A /* Pods_FlowyTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_FlowyTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		1D3EB6132EC0EB7400190420 /* Flowy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Flowy.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		1D3EB6202EC0EB7500190420 /* FlowyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FlowyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		1D3EB62A2EC0EB7500190420 /* FlowyUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = FlowyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		228FC7309A3C301DD73BFC5A /* Pods_Flowy.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Flowy.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		50C1E6229E5D44570FFEE969 /* Pods-Flowy-FlowyUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Flowy-FlowyUITests.debug.xcconfig"; path = "Target Support Files/Pods-Flowy-FlowyUITests/Pods-Flowy-FlowyUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		86E8CAA25033976B86FA949D /* Pods-Flowy.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Flowy.debug.xcconfig"; path = "Target Support Files/Pods-Flowy/Pods-Flowy.debug.xcconfig"; sourceTree = "<group>"; };
+		89FB961464A4CD6FAE84504F /* Pods_Flowy_FlowyUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Flowy_FlowyUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A939004E63A6F6712A150C66 /* Pods-FlowyTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-FlowyTests.release.xcconfig"; path = "Target Support Files/Pods-FlowyTests/Pods-FlowyTests.release.xcconfig"; sourceTree = "<group>"; };
+		B3A51DC37D1134F3B66EE37F /* Pods-Flowy-FlowyUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Flowy-FlowyUITests.release.xcconfig"; path = "Target Support Files/Pods-Flowy-FlowyUITests/Pods-Flowy-FlowyUITests.release.xcconfig"; sourceTree = "<group>"; };
+		D0486EF79551BFE6D0A46F74 /* Pods-Flowy.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Flowy.release.xcconfig"; path = "Target Support Files/Pods-Flowy/Pods-Flowy.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		1D3EB6152EC0EB7400190420 /* Flowy */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
 			path = Flowy;
 			sourceTree = "<group>";
 		};
 		1D3EB6232EC0EB7500190420 /* FlowyTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
 			path = FlowyTests;
 			sourceTree = "<group>";
 		};
 		1D3EB62D2EC0EB7500190420 /* FlowyUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
 			path = FlowyUITests;
 			sourceTree = "<group>";
 		};
@@ -52,6 +73,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3876A2ABF043EC634C32852D /* Pods_Flowy.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -59,6 +81,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				0F321730BB7F970AB560789A /* Pods_FlowyTests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -66,6 +89,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3E40DBEAB4AB5382AFF563C3 /* Pods_Flowy_FlowyUITests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -79,6 +103,8 @@
 				1D3EB6232EC0EB7500190420 /* FlowyTests */,
 				1D3EB62D2EC0EB7500190420 /* FlowyUITests */,
 				1D3EB6142EC0EB7400190420 /* Products */,
+				AAA49B5680800E8B26AC1100 /* Pods */,
+				6483D88FAA34AFF1F4EA53F0 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -92,6 +118,30 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
+		6483D88FAA34AFF1F4EA53F0 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				228FC7309A3C301DD73BFC5A /* Pods_Flowy.framework */,
+				89FB961464A4CD6FAE84504F /* Pods_Flowy_FlowyUITests.framework */,
+				05DCF33CA4BABB953C164B1A /* Pods_FlowyTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		AAA49B5680800E8B26AC1100 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				86E8CAA25033976B86FA949D /* Pods-Flowy.debug.xcconfig */,
+				D0486EF79551BFE6D0A46F74 /* Pods-Flowy.release.xcconfig */,
+				50C1E6229E5D44570FFEE969 /* Pods-Flowy-FlowyUITests.debug.xcconfig */,
+				B3A51DC37D1134F3B66EE37F /* Pods-Flowy-FlowyUITests.release.xcconfig */,
+				0371CC8D88D1097B2B013417 /* Pods-FlowyTests.debug.xcconfig */,
+				A939004E63A6F6712A150C66 /* Pods-FlowyTests.release.xcconfig */,
+			);
+			name = Pods;
+			path = Pods;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -99,9 +149,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 1D3EB6342EC0EB7500190420 /* Build configuration list for PBXNativeTarget "Flowy" */;
 			buildPhases = (
+				864B9D4AE4FE7DB191327B09 /* [CP] Check Pods Manifest.lock */,
 				1D3EB60F2EC0EB7400190420 /* Sources */,
 				1D3EB6102EC0EB7400190420 /* Frameworks */,
 				1D3EB6112EC0EB7400190420 /* Resources */,
+				D5741D9F09289596BDD28AEE /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -111,8 +163,6 @@
 				1D3EB6152EC0EB7400190420 /* Flowy */,
 			);
 			name = Flowy;
-			packageProductDependencies = (
-			);
 			productName = Flowy;
 			productReference = 1D3EB6132EC0EB7400190420 /* Flowy.app */;
 			productType = "com.apple.product-type.application";
@@ -121,6 +171,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 1D3EB6372EC0EB7500190420 /* Build configuration list for PBXNativeTarget "FlowyTests" */;
 			buildPhases = (
+				679B3CF4B5AF1DF88A14B690 /* [CP] Check Pods Manifest.lock */,
 				1D3EB61C2EC0EB7500190420 /* Sources */,
 				1D3EB61D2EC0EB7500190420 /* Frameworks */,
 				1D3EB61E2EC0EB7500190420 /* Resources */,
@@ -134,8 +185,6 @@
 				1D3EB6232EC0EB7500190420 /* FlowyTests */,
 			);
 			name = FlowyTests;
-			packageProductDependencies = (
-			);
 			productName = FlowyTests;
 			productReference = 1D3EB6202EC0EB7500190420 /* FlowyTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -144,9 +193,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 1D3EB63A2EC0EB7500190420 /* Build configuration list for PBXNativeTarget "FlowyUITests" */;
 			buildPhases = (
+				8C9607EB591DB5AD49C65104 /* [CP] Check Pods Manifest.lock */,
 				1D3EB6262EC0EB7500190420 /* Sources */,
 				1D3EB6272EC0EB7500190420 /* Frameworks */,
 				1D3EB6282EC0EB7500190420 /* Resources */,
+				864622C57DFD08721F5AFDC0 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -157,8 +208,6 @@
 				1D3EB62D2EC0EB7500190420 /* FlowyUITests */,
 			);
 			name = FlowyUITests;
-			packageProductDependencies = (
-			);
 			productName = FlowyUITests;
 			productReference = 1D3EB62A2EC0EB7500190420 /* FlowyUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
@@ -230,6 +279,109 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		679B3CF4B5AF1DF88A14B690 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-FlowyTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		864622C57DFD08721F5AFDC0 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Flowy-FlowyUITests/Pods-Flowy-FlowyUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Flowy-FlowyUITests/Pods-Flowy-FlowyUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Flowy-FlowyUITests/Pods-Flowy-FlowyUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		864B9D4AE4FE7DB191327B09 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Flowy-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		8C9607EB591DB5AD49C65104 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Flowy-FlowyUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		D5741D9F09289596BDD28AEE /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Flowy/Pods-Flowy-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Flowy/Pods-Flowy-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Flowy/Pods-Flowy-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		1D3EB60F2EC0EB7400190420 /* Sources */ = {
@@ -392,6 +544,7 @@
 		};
 		1D3EB6352EC0EB7500190420 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 86E8CAA25033976B86FA949D /* Pods-Flowy.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -400,6 +553,7 @@
 				DEVELOPMENT_TEAM = CHT686FZ4J;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need to access your camera to be able to recieve flower images. Please gave the permission to proceed.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -420,6 +574,7 @@
 		};
 		1D3EB6362EC0EB7500190420 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = D0486EF79551BFE6D0A46F74 /* Pods-Flowy.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -428,6 +583,7 @@
 				DEVELOPMENT_TEAM = CHT686FZ4J;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "We need to access your camera to be able to recieve flower images. Please gave the permission to proceed.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -448,6 +604,7 @@
 		};
 		1D3EB6382EC0EB7500190420 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0371CC8D88D1097B2B013417 /* Pods-FlowyTests.debug.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -467,6 +624,7 @@
 		};
 		1D3EB6392EC0EB7500190420 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = A939004E63A6F6712A150C66 /* Pods-FlowyTests.release.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -486,6 +644,7 @@
 		};
 		1D3EB63B2EC0EB7500190420 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 50C1E6229E5D44570FFEE969 /* Pods-Flowy-FlowyUITests.debug.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -503,6 +662,7 @@
 		};
 		1D3EB63C2EC0EB7500190420 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = B3A51DC37D1134F3B66EE37F /* Pods-Flowy-FlowyUITests.release.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
